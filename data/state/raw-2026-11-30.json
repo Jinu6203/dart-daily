@@ -1,0 +1,79 @@
+{
+ "date": "2026-11-30",
+ "raw": 6,
+ "kept": 6,
+ "list": [
+  {
+   "corp_code": "00276083",
+   "corp_name": "피노",
+   "stock_code": "033790",
+   "corp_cls": "K",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "rcept_no": "20261127002040",
+   "flr_nm": "피노",
+   "rcept_dt": "20261130",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "00108977",
+   "corp_name": "대구백화점",
+   "stock_code": "006370",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]주요사항보고서(유형자산양도결정)",
+   "rcept_no": "20261127002039",
+   "flr_nm": "대구백화점",
+   "rcept_dt": "20261130",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "00963000",
+   "corp_name": "썬테크",
+   "stock_code": "217320",
+   "corp_cls": "N",
+   "report_nm": "[첨부정정]주요사항보고서(유상증자결정)",
+   "rcept_no": "20261127002037",
+   "flr_nm": "썬테크",
+   "rcept_dt": "20261130",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "01575361",
+   "corp_name": "세븐브로이맥주",
+   "stock_code": "267080",
+   "corp_cls": "N",
+   "report_nm": "주요사항보고서(감자결정)",
+   "rcept_no": "20261127002034",
+   "flr_nm": "세븐브로이맥주",
+   "rcept_dt": "20261130",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "01492688",
+   "corp_name": "드림인사이트",
+   "stock_code": "362990",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "rcept_no": "20261127002030",
+   "flr_nm": "드림인사이트",
+   "rcept_dt": "20261130",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "00963000",
+   "corp_name": "썬테크",
+   "stock_code": "217320",
+   "corp_cls": "N",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "rcept_no": "20261127002032",
+   "flr_nm": "썬테크",
+   "rcept_dt": "20261130",
+   "rm": "정",
+   "pblntf_ty": "B"
+  }
+ ]
+}

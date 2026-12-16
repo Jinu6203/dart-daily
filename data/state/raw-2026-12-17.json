@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-17",
+ "raw": 2,
+ "kept": 2,
+ "list": [
+  {
+   "corp_code": "00231372",
+   "corp_name": "롯데관광개발",
+   "stock_code": "032350",
+   "corp_cls": "Y",
+   "report_nm": "주식등의대량보유상황보고서(일반)",
+   "rcept_no": "20261216000470",
+   "flr_nm": "김기병",
+   "rcept_dt": "20261217",
+   "rm": "",
+   "pblntf_ty": "D"
+  },
+  {
+   "corp_code": "00151605",
+   "corp_name": "청보",
+   "stock_code": "013720",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]주식등의대량보유상황보고서(약식)",
+   "rcept_no": "20261216000473",
+   "flr_nm": "배진한",
+   "rcept_dt": "20261217",
+   "rm": "",
+   "pblntf_ty": "D"
+  }
+ ]
+}

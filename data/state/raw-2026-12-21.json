@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-21",
+ "raw": 1,
+ "kept": 1,
+ "list": [
+  {
+   "corp_code": "00118345",
+   "corp_name": "디아이동일",
+   "stock_code": "001530",
+   "corp_cls": "Y",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "rcept_no": "20261218000497",
+   "flr_nm": "디아이동일",
+   "rcept_dt": "20261221",
+   "rm": "",
+   "pblntf_ty": "B"
+  }
+ ]
+}

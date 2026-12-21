@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-22",
+ "raw": 8,
+ "kept": 8,
+ "list": [
+  {
+   "corp_code": "01409095",
+   "corp_name": "비트맥스",
+   "stock_code": "377030",
+   "corp_cls": "K",
+   "report_nm": "주요사항보고서(자기전환사채만기전취득결정)",
+   "rcept_no": "20261221000400",
+   "flr_nm": "비트맥스",
+   "rcept_dt": "20261222",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "01409095",
+   "corp_name": "비트맥스",
+   "stock_code": "377030",
+   "corp_cls": "K",
+   "report_nm": "주요사항보고서(자기전환사채만기전취득결정)",
+   "rcept_no": "20261221000399",
+   "flr_nm": "비트맥스",
+   "rcept_dt": "20261222",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "01409095",
+   "corp_name": "비트맥스",
+   "stock_code": "377030",
+   "corp_cls": "K",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "rcept_no": "20261221000398",
+   "flr_nm": "비트맥스",
+   "rcept_dt": "20261222",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "01228515",
+   "corp_name": "앱튼",
+   "stock_code": "270520",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "rcept_no": "20261221000397",
+   "flr_nm": "앱튼",
+   "rcept_dt": "20261222",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "01228515",
+   "corp_name": "앱튼",
+   "stock_code": "270520",
+   "corp_cls": "K",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "rcept_no": "20261221000395",
+   "flr_nm": "앱튼",
+   "rcept_dt": "20261222",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "00618410",
+   "corp_name": "KS인더스트리",
+   "stock_code": "101000",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "rcept_no": "20261221000389",
+   "flr_nm": "KS인더스트리",
+   "rcept_dt": "20261222",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "00978075",
+   "corp_name": "머니무브",
+   "stock_code": "179720",
+   "corp_cls": "N",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "rcept_no": "20261221000394",
+   "flr_nm": "머니무브",
+   "rcept_dt": "20261222",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "00843900",
+   "corp_name": "육일씨엔에쓰",
+   "stock_code": "191410",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "rcept_no": "20261221000391",
+   "flr_nm": "육일씨엔에쓰",
+   "rcept_dt": "20261222",
+   "rm": "",
+   "pblntf_ty": "B"
+  }
+ ]
+}

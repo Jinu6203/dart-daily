@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-23",
+ "raw": 5,
+ "kept": 5,
+ "list": [
+  {
+   "corp_code": "01381984",
+   "corp_name": "SKAI",
+   "stock_code": "357880",
+   "corp_cls": "K",
+   "report_nm": "주요사항보고서(전환사채권발행결정)",
+   "rcept_no": "20261222000671",
+   "flr_nm": "SKAI",
+   "rcept_dt": "20261223",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "01381984",
+   "corp_name": "SKAI",
+   "stock_code": "357880",
+   "corp_cls": "K",
+   "report_nm": "주요사항보고서(유형자산양수결정)",
+   "rcept_no": "20261222000670",
+   "flr_nm": "SKAI",
+   "rcept_dt": "20261223",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "01429840",
+   "corp_name": "아이티아이즈",
+   "stock_code": "372800",
+   "corp_cls": "K",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "rcept_no": "20261222000669",
+   "flr_nm": "아이티아이즈",
+   "rcept_dt": "20261223",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "01405451",
+   "corp_name": "알체라",
+   "stock_code": "347860",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]주요사항보고서(자기전환사채만기전취득결정)",
+   "rcept_no": "20261222000668",
+   "flr_nm": "알체라",
+   "rcept_dt": "20261223",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "01575361",
+   "corp_name": "세븐브로이맥주",
+   "stock_code": "267080",
+   "corp_cls": "N",
+   "report_nm": "[기재정정]주요사항보고서(감자결정)",
+   "rcept_no": "20261222000667",
+   "flr_nm": "세븐브로이맥주",
+   "rcept_dt": "20261223",
+   "rm": "",
+   "pblntf_ty": "B"
+  }
+ ]
+}

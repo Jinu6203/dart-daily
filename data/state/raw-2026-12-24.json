@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-24",
+ "raw": 1,
+ "kept": 1,
+ "list": [
+  {
+   "corp_code": "00475718",
+   "corp_name": "이엠앤아이",
+   "stock_code": "083470",
+   "corp_cls": "K",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "rcept_no": "20261223000794",
+   "flr_nm": "이엠앤아이",
+   "rcept_dt": "20261224",
+   "rm": "",
+   "pblntf_ty": "B"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-29",
+ "raw": 10,
+ "kept": 9,
+ "list": [
+  {
+   "corp_code": "01274310",
+   "corp_name": "이오플로우",
+   "stock_code": "294090",
+   "corp_cls": "K",
+   "report_nm": "주요사항보고서(자본으로인정되는채무증권발행결정)",
+   "rcept_no": "20261228000579",
+   "flr_nm": "이오플로우",
+   "rcept_dt": "20261229",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "01181807",
+   "corp_name": "형지글로벌",
+   "stock_code": "308100",
+   "corp_cls": "K",
+   "report_nm": "주요사항보고서(자기전환사채만기전취득결정)",
+   "rcept_no": "20261228000584",
+   "flr_nm": "형지글로벌",
+   "rcept_dt": "20261229",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "00201432",
+   "corp_name": "비츠로시스",
+   "stock_code": "054220",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]주요사항보고서(자기전환사채매도결정)",
+   "rcept_no": "20261228000578",
+   "flr_nm": "비츠로시스",
+   "rcept_dt": "20261229",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "00155948",
+   "corp_name": "로젠",
+   "stock_code": "033290",
+   "corp_cls": "K",
+   "report_nm": "주식등의대량보유상황보고서(일반)",
+   "rcept_no": "20261229000009",
+   "flr_nm": "대명화학",
+   "rcept_dt": "20261229",
+   "rm": "",
+   "pblntf_ty": "D"
+  },
+  {
+   "corp_code": "01819867",
+   "corp_name": "미래에셋비전스팩6호",
+   "stock_code": "478440",
+   "corp_cls": "K",
+   "report_nm": "주식등의대량보유상황보고서(약식)",
+   "rcept_no": "20261229000002",
+   "flr_nm": "박찬혁",
+   "rcept_dt": "20261229",
+   "rm": "",
+   "pblntf_ty": "D"
+  },
+  {
+   "corp_code": "00369569",
+   "corp_name": "비케이홀딩스",
+   "stock_code": "050090",
+   "corp_cls": "K",
+   "report_nm": "의결권대리행사권유참고서류",
+   "rcept_no": "20261228000583",
+   "flr_nm": "비케이홀딩스",
+   "rcept_dt": "20261229",
+   "rm": "",
+   "pblntf_ty": "D"
+  },
+  {
+   "corp_code": "00843900",
+   "corp_name": "육일씨엔에쓰",
+   "stock_code": "191410",
+   "corp_cls": "K",
+   "report_nm": "주식등의대량보유상황보고서(약식)",
+   "rcept_no": "20261228000580",
+   "flr_nm": "라이저1호조합",
+   "rcept_dt": "20261229",
+   "rm": "",
+   "pblntf_ty": "D"
+  },
+  {
+   "corp_code": "01950720",
+   "corp_name": "제논",
+   "stock_code": "0158J0",
+   "corp_cls": "K",
+   "report_nm": "주식등의대량보유상황보고서(약식)",
+   "rcept_no": "20261228000585",
+   "flr_nm": "알바트로스퓨처모빌리티펀드",
+   "rcept_dt": "20261229",
+   "rm": "",
+   "pblntf_ty": "D"
+  },
+  {
+   "corp_code": "00991191",
+   "corp_name": "앱클론",
+   "stock_code": "174900",
+   "corp_cls": "K",
+   "report_nm": "투자판단관련주요경영사항(임상시험결과) (AT101 (네스페셀) 임상 제1/2상 시험 Topline data 수령)",
+   "rcept_no": "20261229900001",
+   "flr_nm": "앱클론",
+   "rcept_dt": "20261229",
+   "rm": "코",
+   "pblntf_ty": "I"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-31",
+ "raw": 8,
+ "kept": 8,
+ "list": [
+  {
+   "corp_code": "01259232",
+   "corp_name": "노바텍",
+   "stock_code": "285490",
+   "corp_cls": "K",
+   "report_nm": "주요사항보고서(자기주식처분결정)",
+   "rcept_no": "20261231000001",
+   "flr_nm": "노바텍",
+   "rcept_dt": "20261231",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "01381984",
+   "corp_name": "SKAI",
+   "stock_code": "357880",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]주요사항보고서(자본으로인정되는채무증권발행결정)",
+   "rcept_no": "20261231000002",
+   "flr_nm": "SKAI",
+   "rcept_dt": "20261231",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "01381984",
+   "corp_name": "SKAI",
+   "stock_code": "357880",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "rcept_no": "20261230001055",
+   "flr_nm": "SKAI",
+   "rcept_dt": "20261231",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "01381984",
+   "corp_name": "SKAI",
+   "stock_code": "357880",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]주요사항보고서(유형자산양수결정)",
+   "rcept_no": "20261230001051",
+   "flr_nm": "SKAI",
+   "rcept_dt": "20261231",
+   "rm": "",
+   "pblntf_ty": "B"
+  },
+  {
+   "corp_code": "00105271",
+   "corp_name": "케이씨씨",
+   "stock_code": "002380",
+   "corp_cls": "Y",
+   "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "rcept_no": "20261231000012",
+   "flr_nm": "백창기",
+   "rcept_dt": "20261231",
+   "rm": "",
+   "pblntf_ty": "D"
+  },
+  {
+   "corp_code": "00156600",
+   "corp_name": "한주라이트메탈",
+   "stock_code": "198940",
+   "corp_cls": "K",
+   "report_nm": "주식등의대량보유상황보고서(일반)",
+   "rcept_no": "20261231000008",
+   "flr_nm": "이용진",
+   "rcept_dt": "20261231",
+   "rm": "",
+   "pblntf_ty": "D"
+  },
+  {
+   "corp_code": "00156600",
+   "corp_name": "한주라이트메탈",
+   "stock_code": "198940",
+   "corp_cls": "K",
+   "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "rcept_no": "20261231000004",
+   "flr_nm": "이용진",
+   "rcept_dt": "20261231",
+   "rm": "",
+   "pblntf_ty": "D"
+  },
+  {
+   "corp_code": "00169215",
+   "corp_name": "에너토크",
+   "stock_code": "019990",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]주식매수선택권부여에관한신고",
+   "rcept_no": "20261231000011",
+   "flr_nm": "에너토크",
+   "rcept_dt": "20261231",
+   "rm": "",
+   "pblntf_ty": "E"
+  }
+ ]
+}
